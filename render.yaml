@@ -21,7 +21,6 @@ services:
   - type: web
     name: complainhub-frontend
     env: static
-    region: oregon
     rootDir: client
     buildCommand: npm install && npm run build
     staticPublishPath: dist
